@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#edf4ef">
+    <meta
+      name="description"
+      content="AI 中转站推荐与 PokeAPI 评测：GPT 重点线路低至官方原价 0.03×，Claude 低至 0.2×，覆盖 GPT、Claude、Gemini、Grok，支持透明计费、在线率监控与 7×24 小时运维。"
+    >
+    <meta
+      name="keywords"
+      content="AI中转站推荐,AI API中转,PokeAPI,GPT API,Claude API,Gemini API,Grok API,API代理"
+    >
+    <meta name="author" content="zhibeigg">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:site_name" content="AI Relay Guide">
+    <meta property="og:title" content="AI 中转站推荐｜PokeAPI 评测">
+    <meta
+      property="og:description"
+      content="GPT 0.03×、Claude 0.2×。从价格、模型覆盖、稳定性、客服和合规能力审视 PokeAPI。"
+    >
+    <meta
+      property="og:url"
+      content="https://zhibeigg.github.io/ai-api-relay-guide/"
+    >
+    <meta
+      property="og:image"
+      content="https://zhibeigg.github.io/ai-api-relay-guide/assets/pokeapi-logo.png"
+    >
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="AI 中转站推荐｜PokeAPI 评测">
+    <meta
+      name="twitter:description"
+      content="GPT 0.03×、Claude 0.2×；透明计费，多模型覆盖，7×24 小时运维。"
+    >
+    <link rel="canonical" href="https://zhibeigg.github.io/ai-api-relay-guide/">
+    <link rel="icon" type="image/png" href="./assets/pokeapi-logo.png">
+    <link rel="apple-touch-icon" href="./assets/pokeapi-logo.png">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="preload" href="./assets/fonts/anybody-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/atkinson-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./styles.css">
+    <title>AI 中转站推荐｜PokeAPI 评测：GPT 0.03× / Claude 0.2×</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "AI 中转站推荐｜PokeAPI 评测",
+        "description": "从价格、模型覆盖、在线率监控、运维响应与企业合规角度整理 PokeAPI。",
+        "inLanguage": "zh-CN",
+        "mainEntityOfPage": "https://zhibeigg.github.io/ai-api-relay-guide/",
+        "about": {
+          "@type": "Organization",
+          "name": "PokeAPI",
+          "url": "https://www.poke2api.com/home"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "zhibeigg"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+    <header class="site-header" aria-label="主导航">
+      <div class="shell site-header__inner">
+        <a class="brand" href="#top" aria-label="返回页面顶部">
+          <img src="./assets/pokeapi-logo.png" width="42" height="42" alt="PokeAPI 标志">
+          <span>PokeAPI</span>
+        </a>
+
+        <nav class="site-nav" aria-label="页面索引">
+          <a href="#rates">倍率</a>
+          <a href="#review">评测</a>
+          <a href="#connect">接入</a>
+          <a href="#promise">承诺</a>
+        </nav>
+
+        <a
+          class="header-action"
+          href="https://www.poke2api.com/home"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          访问官网
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" id="top" aria-labelledby="hero-title">
+        <div class="hero__index" aria-hidden="true">
+          <span>AI RELAY</span>
+          <span>FIELD NOTE / 01</span>
+        </div>
+
+        <div class="hero__copy">
+          <p class="eyebrow">AI 中转站推荐 · PokeAPI 评测档案</p>
+          <h1 id="hero-title" class="hero__title">
+            <span>先看价格，</span>
+            <span class="hero__title-offset">再看底线。</span>
+          </h1>
+          <p class="hero__lead">
+            PokeAPI 致力于为开发者提供稳定、高质量的 AI 模型 API 中转服务。
+            覆盖 Claude、GPT、Gemini、Grok 等主流模型，以透明倍率、持续监控和快速支持，
+            把复杂的多模型接入收束为一套可长期依赖的接口。
+          </p>
+          <div class="hero__actions">
+            <a
+              class="button button--primary"
+              href="https://www.poke2api.com/home"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              开始使用 PokeAPI
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              class="button button--text"
+              href="https://docs.poke2api.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              阅读接入文档
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="verdict" aria-label="评测结论">
+          <img src="./assets/pokeapi-logo.png" width="88" height="88" alt="">
+          <div class="verdict__meta">
+            <span>编辑结论</span>
+            <strong>推荐</strong>
+          </div>
+          <p>
+            适合重视成本、模型真实性、账单透明度与持续运维支持的开发者和团队。
+          </p>
+          <div class="monitoring-note">
+            <span class="monitoring-note__dot" aria-hidden="true"></span>
+            在线率持续监控
+          </div>
+        </aside>
+      </section>
+
+      <section class="rate-stage" id="rates" aria-labelledby="rates-title">
+        <div class="shell">
+          <div class="section-heading section-heading--compact">
+            <p class="eyebrow">PRICE SIGNAL</p>
+            <h2 id="rates-title">重点线路倍率</h2>
+            <p>所有计费按官方原价倍率折算，调用后可核对明细。</p>
+          </div>
+
+          <div class="rate-list">
+            <article class="rate-row" data-reveal>
+              <div class="rate-row__label">
+                <span>01</span>
+                <h3>GPT</h3>
+                <p>OpenAI Responses / Chat Completions / Codex 生态</p>
+              </div>
+              <div class="rate-row__value">
+                <strong>0.03</strong>
+                <span>× 官方原价</span>
+              </div>
+            </article>
+
+            <article class="rate-row" data-reveal>
+              <div class="rate-row__label">
+                <span>02</span>
+                <h3>Claude</h3>
+                <p>Anthropic Messages / Claude Code / Agent 工作流</p>
+              </div>
+              <div class="rate-row__value">
+                <strong>0.2</strong>
+                <span>× 官方原价</span>
+              </div>
+            </article>
+          </div>
+
+          <p class="rate-disclaimer">
+            以上为重点线路标称倍率。具体模型、分组、活动、缓存计费与实时价格，
+            请以 PokeAPI 控制台实际展示为准。
+          </p>
+        </div>
+      </section>
+
+      <section class="model-section shell" aria-labelledby="models-title">
+        <div class="section-heading">
+          <p class="eyebrow">ONE GATEWAY / MANY MODELS</p>
+          <h2 id="models-title">一套入口，覆盖主流模型。</h2>
+          <p>
+            不必为每家厂商维护一套账单和连接方式。PokeAPI 将模型选择、协议适配、
+            路由与计费集中到同一控制台。
+          </p>
+        </div>
+
+        <div class="model-map" data-reveal>
+          <ul class="model-map__sources">
+            <li><span>GPT</span><small>OpenAI</small></li>
+            <li><span>Claude</span><small>Anthropic</small></li>
+            <li><span>Gemini</span><small>Google</small></li>
+            <li><span>Grok</span><small>xAI</small></li>
+          </ul>
+
+          <div class="model-map__route" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="model-map__core">
+            <img src="./assets/pokeapi-logo.png" width="72" height="72" alt="">
+            <strong>PokeAPI</strong>
+            <small>统一路由 · 透明计费</small>
+          </div>
+
+          <div class="model-map__outputs">
+            <span>OpenAI-compatible</span>
+            <span>Anthropic-compatible</span>
+            <span>CLI / SDK / Agent</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="review-section" id="review" aria-labelledby="review-title">
+        <div class="shell review-layout">
+          <div class="section-heading review-layout__heading">
+            <p class="eyebrow">WHY POKEAPI</p>
+            <h2 id="review-title">推荐，不只因为便宜。</h2>
+            <p>
+              低倍率解决的是预算问题；真实模型、稳定路由、可核对账单和及时响应，
+              才决定一条 API 能不能进入长期项目。
+            </p>
+          </div>
+
+          <dl class="review-list">
+            <div data-reveal>
+              <dt><span>01</span>模型与节点</dt>
+              <dd>
+                覆盖 Claude、GPT、Gemini、Grok 等主流模型。所有节点经过筛选，
+                优先保障低延迟与高可用，不用低配模型冒充高配模型。
+              </dd>
+            </div>
+            <div data-reveal>
+              <dt><span>02</span>透明计费</dt>
+              <dd>
+                费用按官方原价倍率折算，账单明细可追溯。先知道价格，再决定模型，
+                避免含糊套餐和不可解释的余额消耗。
+              </dd>
+            </div>
+            <div data-reveal>
+              <dt><span>03</span>稳定性</dt>
+              <dd>
+                在线率持续监控，运维团队 7×24 小时响应。账号、线路和模型适配由团队持续维护，
+                不把故障处理留给用户。
+              </dd>
+            </div>
+            <div data-reveal>
+              <dt><span>04</span>接入支持</dt>
+              <dd>
+                社群活跃，客服支持快速接入。无论是第一次配置 API，还是迁移现有 CLI、SDK、
+                编程 Agent，都能获得明确的接入路径。
+              </dd>
+            </div>
+            <div data-reveal>
+              <dt><span>05</span>企业合规</dt>
+              <dd>
+                面向团队采购提供透明账单与合规发票支持。具体票种、抬头和开票规则，
+                以平台当期说明为准。
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="connect-section shell" id="connect" aria-labelledby="connect-title">
+        <div class="section-heading">
+          <p class="eyebrow">QUICK CONNECT</p>
+          <h2 id="connect-title">改一个 Base URL，就能开始。</h2>
+          <p>
+            在 PokeAPI 控制台创建对应分组的 API Key，再把现有客户端指向以下地址。
+          </p>
+        </div>
+
+        <div class="endpoint-list">
+          <article class="endpoint-row" data-reveal>
+            <div>
+              <span class="endpoint-row__protocol">OpenAI / Codex</span>
+              <h3>OpenAI 兼容地址</h3>
+              <p>Responses、Chat Completions、图片与 Codex 工具使用。</p>
+            </div>
+            <code>https://www.poke2api.com/v1</code>
+            <button
+              class="copy-button"
+              type="button"
+              data-copy="https://www.poke2api.com/v1"
+              aria-label="复制 OpenAI 兼容地址"
+            >
+              复制地址
+            </button>
+          </article>
+
+          <article class="endpoint-row" data-reveal>
+            <div>
+              <span class="endpoint-row__protocol">Anthropic / Gemini</span>
+              <h3>Claude 与 Gemini 地址</h3>
+              <p>Claude Messages、Claude Code 与 Gemini CLI 使用根地址。</p>
+            </div>
+            <code>https://www.poke2api.com</code>
+            <button
+              class="copy-button"
+              type="button"
+              data-copy="https://www.poke2api.com"
+              aria-label="复制 Claude 与 Gemini 地址"
+            >
+              复制地址
+            </button>
+          </article>
+        </div>
+
+        <a
+          class="text-link"
+          href="https://docs.poke2api.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          查看 Codex、Claude Code、Gemini CLI 与常用客户端教程
+          <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+      <section class="promise-section" id="promise" aria-labelledby="promise-title">
+        <div class="shell">
+          <div class="section-heading section-heading--inverse">
+            <p class="eyebrow">THE BOTTOM LINE</p>
+            <h2 id="promise-title">价格可以低，底线不能低。</h2>
+            <p>PokeAPI 的服务承诺，应该体现在每一次路由、账单和故障响应里。</p>
+          </div>
+
+          <ol class="promise-list">
+            <li data-reveal>
+              <span>01</span>
+              <strong>不掺水</strong>
+              <p>真实模型与清晰映射，不用低规格模型冒充目标模型。</p>
+            </li>
+            <li data-reveal>
+              <span>02</span>
+              <strong>不限速</strong>
+              <p>平台侧不主动压低调用速度；实际吞吐仍受上游、模型和分组规则影响。</p>
+            </li>
+            <li data-reveal>
+              <span>03</span>
+              <strong>不跑路</strong>
+              <p>以长期主义维护账号池、线路、文档、客服和开发者社群。</p>
+            </li>
+            <li data-reveal>
+              <span>04</span>
+              <strong>内容不留存</strong>
+              <p>不持久化保存提示词与回复正文，仅处理账户、路由、计费和安全所需数据。</p>
+            </li>
+            <li data-reveal>
+              <span>05</span>
+              <strong>账单透明</strong>
+              <p>按官方原价倍率折算，费用明细可核对，不用模糊规则掩盖成本。</p>
+            </li>
+            <li data-reveal>
+              <span>06</span>
+              <strong>合规开票</strong>
+              <p>支持企业采购与合规发票需求，具体规则以平台服务说明为准。</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="audience-section shell" aria-labelledby="audience-title">
+        <div class="audience-section__copy">
+          <p class="eyebrow">BUILT FOR REAL WORK</p>
+          <h2 id="audience-title">从个人项目，到企业工作流。</h2>
+          <p>
+            个人开发者需要的是低门槛，初创团队需要的是预算可控，企业用户需要的是稳定、支持与合规。
+            PokeAPI 把这些需求放在同一条服务链路里。
+          </p>
+        </div>
+
+        <ul class="audience-list">
+          <li><span>个人开发者</span><small>编程 Agent、写作、研究与自动化</small></li>
+          <li><span>初创团队</span><small>多模型试验、产品迭代与成本控制</small></li>
+          <li><span>企业用户</span><small>稳定接入、透明采购与合规发票</small></li>
+        </ul>
+
+        <div class="closing-cta">
+          <p>如果你正在比较 AI 中转站，先用一笔可控的小额度完成真实工作流测试。</p>
+          <a
+            class="button button--primary"
+            href="https://www.poke2api.com/home"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            前往 PokeAPI
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell site-footer__grid">
+        <div>
+          <strong>AI RELAY GUIDE</strong>
+          <p>面向开发者的 AI API 中转站公开推荐档案。</p>
+        </div>
+        <div>
+          <span>评测口径</span>
+          <p>价格透明度、模型覆盖、协议兼容、稳定运维、客服响应与企业合规。</p>
+        </div>
+        <div>
+          <span>免责声明</span>
+          <p>
+            本页面为公开信息整理与推荐内容，不代表 OpenAI、Anthropic、Google 或 xAI 官方背书。
+            费率和服务规则可能调整，请以 PokeAPI 官网实时信息与服务条款为准。
+          </p>
+        </div>
+      </div>
+      <div class="shell site-footer__bottom">
+        <span>© <span id="current-year">2026</span> AI Relay Guide</span>
+        <a href="#top">返回顶部 ↑</a>
+      </div>
+    </footer>
+
+    <div class="sr-only" id="copy-status" aria-live="polite"></div>
+    <script src="./script.js" defer></script>
+  </body>
+</html>

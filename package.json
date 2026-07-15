@@ -1,0 +1,11 @@
+{
+  "name": "ai-api-relay-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI API relay recommendation and PokeAPI review landing page",
+  "scripts": {
+    "serve": "python -m http.server 4173",
+    "check:js": "node --check script.js"
+  },
+  "license": "MIT"
+}

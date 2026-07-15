@@ -1,0 +1,9 @@
+node_modules/
+.tmp-fonts/
+.lighthouseci/
+playwright-report/
+test-results/
+screenshots/
+*.log
+.DS_Store
+Thumbs.db

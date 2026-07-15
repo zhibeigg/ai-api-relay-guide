@@ -1,0 +1,19 @@
+{
+  "name": "AI 中转站推荐｜PokeAPI 评测",
+  "short_name": "AI Relay Guide",
+  "description": "面向开发者的 AI API 中转站推荐与 PokeAPI 评测。",
+  "lang": "zh-CN",
+  "start_url": "/ai-api-relay-guide/",
+  "scope": "/ai-api-relay-guide/",
+  "display": "standalone",
+  "background_color": "#edf4ef",
+  "theme_color": "#edf4ef",
+  "icons": [
+    {
+      "src": "./assets/pokeapi-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
