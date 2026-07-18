@@ -88,3 +88,5 @@ https://www.poke2api.com
 ## License
 
 [MIT](./LICENSE)
+
+- [JiuRelay](https://jiurelay.com/) - Free AI API relay for GPT, Claude, GLM. No registration required, 1-hour valid key, OpenAI/Anthropic compatible.
