@@ -323,7 +323,28 @@
               复制地址
             </button>
           </article>
+
+          <article class="endpoint-row" data-reveal>
+            <div>
+              <span class="endpoint-row__protocol">Grok / xAI</span>
+              <h3>Grok 4.5 接入</h3>
+              <p>使用 OpenAI 兼容地址与标准 Chat Completions 消息格式；模型名必须写为 <code>grok-4.5</code>。</p>
+            </div>
+            <code>model: grok-4.5</code>
+            <button
+              class="copy-button"
+              type="button"
+              data-copy="grok-4.5"
+              aria-label="复制 Grok 4.5 模型名"
+            >
+              复制模型名
+            </button>
+          </article>
         </div>
+
+        <p class="rate-disclaimer">
+          Grok 返回通用 400 时，先核对模型名、<code>/v1/chat/completions</code> 端点、<code>messages</code> 结构以及工具与 <code>tool_choice</code> 是否匹配。可先用纯文本请求验证；如仍失败，请附上响应头中的 <code>X-PokeAPI-Request-ID</code> 联系支持。
+        </p>
 
         <a
           class="text-link"
