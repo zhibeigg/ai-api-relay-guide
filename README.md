@@ -61,6 +61,29 @@ https://www.poke2api.com/v1
 https://www.poke2api.com
 ```
 
+### Grok / xAI
+
+Grok 使用 OpenAI 兼容地址，并使用准确模型名 `grok-4.5`：
+
+```bash
+curl https://www.poke2api.com/v1/chat/completions \
+  -H "Authorization: Bearer $POKEAPI_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "grok-4.5",
+    "messages": [{"role": "user", "content": "你好，请简短介绍自己。"}],
+    "stream": false
+  }'
+```
+
+如果 Grok 返回 `[PokeAPI] 模型请求格式无效`（HTTP 400），这通常表示上游拒绝了请求结构，而非模型未支持。请依次核对：
+
+1. 模型名必须是 `grok-4.5`，不能写成 `grok4.5`；
+2. 先用 `/v1/chat/completions` 与标准 `messages` 结构验证纯文本请求；
+3. 使用工具时，`tools` 必须为标准 OpenAI function 定义，且不要单独发送没有对应工具的 `tool_choice`；
+4. 若请求来自 Responses/Codex 客户端，先移除其专用的命名空间、图片生成或自定义工具字段以定位问题；
+5. 若仍失败，请在工单中附上响应头 `X-PokeAPI-Request-ID`，便于定位被脱敏的上游 400 原因。
+
 请先在 PokeAPI 控制台创建对应分组的 API Key，再参考[官方接入文档](https://docs.poke2api.com)配置 Codex、Claude Code、Gemini CLI、OpenCode、Cursor、Cline 或其他兼容客户端。
 
 ## 服务承诺
